@@ -1,5 +1,7 @@
 # RFID Anak Pulang Sekolah — ESP32 + RC522
 
+Video YouTube (Short): https://youtube.com/shorts/51rjBopH9hs
+
 Anak pulang sekolah, tapi kamu masih di kantor. Alat ini yang lapor: anak menempelkan kartu RFID ke modul RC522, kunci elektrik terbuka, dan HP orang tua langsung dapat notifikasi Telegram — "Alif sudah sampai rumah."
 
 Kode dari YouTube Short **"RFID Anak Pulang Sekolah"**.
