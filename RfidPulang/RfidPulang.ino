@@ -1,3 +1,8 @@
+/*
+ * Video YouTube (Short): https://youtube.com/shorts/51rjBopH9hs
+ * Channel: Sagalana — https://www.youtube.com/@sagalana8347
+ */
+
 // ============================================================
 // RFID Anak Pulang Sekolah — ESP32 + RC522
 // Kode dari YouTube Short "RFID Anak Pulang Sekolah"
